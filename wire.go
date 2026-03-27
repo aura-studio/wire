@@ -7,8 +7,11 @@ import (
 	"net/http/httptest"
 	"strings"
 
+	"github.com/aura-studio/dynamic"
 	"github.com/gin-gonic/gin"
 )
+
+var _ dynamic.Tunnel = (*Wire)(nil)
 
 type Wire struct {
 	engine *gin.Engine
@@ -18,6 +21,10 @@ func New(engine *gin.Engine) *Wire {
 	return &Wire{
 		engine: engine,
 	}
+}
+
+func (s *Wire) Meta() string {
+	return ""
 }
 
 func (s *Wire) Init() {
