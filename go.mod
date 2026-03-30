@@ -3,11 +3,9 @@ module github.com/aura-studio/wire
 go 1.24.1
 
 require (
-	github.com/aura-studio/dynamic v0.0.0
+	github.com/aura-studio/dynamic v1.6.18
 	github.com/gin-gonic/gin v1.9.0
 )
-
-replace github.com/aura-studio/dynamic => ../dynamic
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.36.2 // indirect
